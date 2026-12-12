@@ -1,0 +1,16 @@
+{
+  "build": "ysy9-27e258",
+  "stack": [
+    "java",
+    "javascript",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 409,
+  "rev": "rt8e-be3c"
+}
+# rawfg4
